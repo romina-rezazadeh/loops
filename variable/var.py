@@ -1,5 +1,5 @@
-i=2
-j=3
-k=i+j
-s="romina_rezazadeh"
-print(type(s))
+i=[20,14,15,16,22,"next"]
+k=i[-2]
+i[1]=19.5
+j=i[0:2]
+print(j)
