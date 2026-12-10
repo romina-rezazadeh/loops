@@ -1,0 +1,5 @@
+i=input('Please Enter a Number')
+i=int(i)
+j=input('Pleas Enter another Number')
+j=int(j)
+print(i+j)
